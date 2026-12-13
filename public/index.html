@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Weather Forecast</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <main class="container">
+
+            <header class="header">
+                <h1>Weather Forecast</h1>
+                <p>Find the weather forecast for any location.</p>
+            </header>
+
+            <section class="search-section">
+                <h2>Search for a Location</h2>
+
+                <form id="weather-form">
+                    <input type="text" id="place-input" placeholder="Enter a city or place name..." required>
+
+                    <button type="submit" id="search-button">
+                        Search
+                    </button>
+                </form>
+
+                <p class="search-hint">
+                    Include a state or country to help identify your location.
+                </p>
+            </section>
+
+            <div id="message" class="message" role="status" aria-live="polite"></div>
+
+            <section id="weather-results" class="weather-results" hidden>
+
+                <div class="location-heading">
+                    <h2 id="location-name"></h2>
+                    <p id="location-details"></p>
+                </div>
+
+                <h3>5-Day Forecast</h3>
+
+                <div id="forecast-container" class="forecast-container">
+                </div>
+
+            </section>
+
+            <footer>
+                <p>Weather data provided by Open-Meteo</p>
+            </footer>
+
+        </main>
+
+        <script src="script.js"></script>
+
+    </body>
+
+</html>
